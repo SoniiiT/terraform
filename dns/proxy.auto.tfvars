@@ -18,8 +18,12 @@ proxy_records = {
     name      = "calibre-web"
     addresses = ["192.168.178.30"]
   }
-  "chaptarr" = {
-    name      = "chaptarr"
+  "bindery" = {
+    name      = "bindery"
+    addresses = ["192.168.178.30"]
+  }
+  "spokarr" = {
+    name      = "spokarr"
     addresses = ["192.168.178.30"]
   }
   "kavita" = {
