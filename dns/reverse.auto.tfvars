@@ -40,14 +40,6 @@ ptr_records = {
     name = "46"
     ptr  = "lxc-remotely.home.soniiit.net."
   }
-  "lxc-teleport-server" = {
-    name = "47"
-    ptr  = "lxc-teleport-server.home.soniiit.net."
-  }
-  "lxc-teleport-proxy" = {
-    name = "48"
-    ptr  = "lxc-teleport-proxy.home.soniiit.net."
-  }
   "lxc-semaphore" = {
     name = "50"
     ptr  = "lxc-semaphore.home.soniiit.net."

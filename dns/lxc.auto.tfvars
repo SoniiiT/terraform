@@ -20,14 +20,6 @@ lxc_records = {
     name      = "lxc-remotely"
     addresses = ["192.168.178.46"]
   }
-  "lxc-teleport-server" = {
-    name      = "lxc-teleport-server"
-    addresses = ["192.168.178.47"]
-  }
-  "lxc-teleport-proxy" = {
-    name      = "lxc-teleport-proxy"
-    addresses = ["192.168.178.48"]
-  }
   "lxc-semaphore" = {
     name      = "lxc-semaphore"
     addresses = ["192.168.178.50"]

@@ -19,10 +19,4 @@ lxc_containers = {
     ip           = "192.168.178.52"
     os_disk_size = "20G"
   }
-  "lxc-teleport-proxy" = {
-    vmid   = 105
-    cores  = 1
-    memory = 4096
-    ip     = "192.168.178.48"
-  }
 }
