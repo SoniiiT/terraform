@@ -92,6 +92,14 @@ proxy_records = {
     name      = "dns"
     addresses = ["192.168.178.30"]
   }
+  "adguard" = {
+    name      = "adguard"
+    addresses = ["192.168.178.30"]
+  }
+  "technitium" = {
+    name      = "technitium"
+    addresses = ["192.168.178.30"]
+  }
   "it" = {
     name      = "it"
     addresses = ["192.168.178.30"]
