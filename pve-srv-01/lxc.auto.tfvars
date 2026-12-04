@@ -6,16 +6,16 @@ lxc_containers = {
     memory = 1024
     ip     = "192.168.178.3"
   }
-  # lxc-technitium ersetzt lxc-bind9 (BIND -> Technitium DNS)
-  # Temporäre IP .41 für die Anlage; Cutover auf 192.168.178.3 erfolgt
-  # erst NACH Stopp von lxc-bind9 (kein IP-Konflikt im Netz).
-  "lxc-technitium" = {
-    vmid         = 109
-    cores        = 1
-    memory       = 4096
-    ip           = "192.168.178.41"
-    os_disk_size = "32G"
-  }
+  # lxc-technitium ersetzt lxc-bind9 (BIND -> Technitium DNS).
+    # Cutover abgeschlossen 2026-12-04: lxc-bind9 gestoppt, Technitium
+    # hat 192.168.178.3 übernommen.
+    "lxc-technitium" = {
+      vmid         = 109
+      cores        = 1
+      memory       = 4096
+      ip           = "192.168.178.3"
+      os_disk_size = "32G"
+    }
   "lxc-remotely" = {
     vmid   = 103
     cores  = 1
