@@ -44,4 +44,11 @@ resource "proxmox_lxc" "lxc_container" {
   }
 
   onboot = true
+
+  # nameserver: Proxmox speichert Leerzeichen-getrennt, der Provider will Kommas
+  # -> dauerhafter Drift. features: manuelle Proxmox-Flags (z.B. keyctl) nicht
+  # entfernen (feature-flags brauchen root@pam, API-Token darf das nicht).
+  lifecycle {
+    ignore_changes = [nameserver, features]
+  }
 }
