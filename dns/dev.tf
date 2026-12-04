@@ -1,8 +1,8 @@
-resource "dns_a_record_set" "dev" {
+resource "technitium_record_a" "dev" {
   for_each = var.dev_records
 
-  zone      = var.dev_dns_zone
-  name      = each.value.name
-  addresses = each.value.addresses
-  ttl       = coalesce(each.value.ttl, var.dns_ttl)
+  zone       = technitium_zone.dev.zone
+  domain     = trimsuffix("${each.value.name}.${var.dev_dns_zone}", ".")
+  ip_address = each.value.addresses[0]
+  ttl        = coalesce(each.value.ttl, var.dns_ttl)
 }

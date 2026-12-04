@@ -7,24 +7,19 @@ terraform {
   }
 
     required_providers {
-        dns = {
-            source = "hashicorp/dns"
-            version = "3.4.1"
+        technitium = {
+            source = "ilijamt/technitium"
+            version = "0.1.0"
         }
     }
 }
 
-variable "tsig_key" {
+variable "technitium_token" {
     type = string
     sensitive = true
 }
 
-provider "dns" {
-    update {
-        server        = "192.168.178.3"
-        key_name      = "tsig-key."
-        key_algorithm = "hmac-sha256"
-        key_secret    = var.tsig_key
-        transport     = "tcp"
-    }
+provider "technitium" {
+    host  = "http://192.168.178.3:5380"
+    token = var.technitium_token
 }
