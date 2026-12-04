@@ -9,7 +9,7 @@ terraform {
     required_providers {
         technitium = {
             source = "ilijamt/technitium"
-            version = ">= 1.0"
+            version = "0.1.0"
         }
     }
 }
