@@ -5,6 +5,7 @@ lxc_containers = {
     cores  = 1
     memory = 1024
     ip     = "192.168.178.3"
+    onboot = false
   }
   # lxc-technitium ersetzt lxc-bind9 (BIND -> Technitium DNS).
   # Cutover abgeschlossen 2026-12-04: lxc-bind9 gestoppt, Technitium

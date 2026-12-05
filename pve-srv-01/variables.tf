@@ -61,9 +61,10 @@ variable "lxc_containers" {
     ip                   = string
     os_disk_size         = optional(string, "32G")
     data_disk_size       = optional(string, null)
-    data_disk_mountpoint = optional(string, "/mnt/data")
-  }))
-}
+        data_disk_mountpoint = optional(string, "/mnt/data")
+        onboot               = optional(bool, true)
+      }))
+    }
 
 variable "k3s_vms" {
   description = "Map of K3s VMs to create"

@@ -43,7 +43,7 @@ resource "proxmox_lxc" "lxc_container" {
     nesting = true
   }
 
-  onboot = true
+  onboot = coalesce(each.value.onboot, true)
 
   # nameserver: Proxmox speichert Leerzeichen-getrennt, der Provider will Kommas
   # -> dauerhafter Drift. features: manuelle Proxmox-Flags (z.B. keyctl) nicht
