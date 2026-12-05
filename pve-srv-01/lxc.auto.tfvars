@@ -6,12 +6,12 @@ lxc_containers = {
     memory = 1024
     ip     = "192.168.178.3"
   }
-# lxc-technitium ersetzt lxc-bind9 (BIND -> Technitium DNS).
+  # lxc-technitium ersetzt lxc-bind9 (BIND -> Technitium DNS).
   # Cutover abgeschlossen 2026-12-04: lxc-bind9 gestoppt, Technitium
-  # hat 192.168.178.3 übernommen.
+  # hat 192.168.178.3 übernommen. Cores 2 (Host-Last, DNS-Antwortzeit).
   "lxc-technitium" = {
     vmid         = 109
-    cores        = 1
+    cores        = 2
     memory       = 4096
     ip           = "192.168.178.3"
     os_disk_size = "32G"
