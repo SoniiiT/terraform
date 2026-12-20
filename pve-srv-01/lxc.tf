@@ -46,9 +46,13 @@ resource "proxmox_lxc" "lxc_container" {
   onboot = coalesce(each.value.onboot, true)
 
   # nameserver: Proxmox speichert Leerzeichen-getrennt, der Provider will Kommas
-  # -> dauerhafter Drift. features: manuelle Proxmox-Flags (z.B. keyctl) nicht
-  # entfernen (feature-flags brauchen root@pam, API-Token darf das nicht).
-  lifecycle {
-    ignore_changes = [nameserver, features]
-  }
+    # -> dauerhafter Drift. features: manuelle Proxmox-Flags (z.B. keyctl) nicht
+    # entfernen (feature-flags brauchen root@pam, API-Token darf das nicht).
+    # ssh_public_keys + password: NUR beim Create gesetzt. Aendert sich der Key,
+    # darf Terraform den Container NICHT neu provisionieren (destroy+recreate)
+    # -> das wuerde das Rootfs loeschen (Docker/Apps weg) und ist bei stateful
+    # Guests (z.B. lxc-pelican) inakzeptabel. Key-Rotation laeuft ueber Ansible.
+    lifecycle {
+      ignore_changes = [nameserver, features, ssh_public_keys, password]
+    }
 }
