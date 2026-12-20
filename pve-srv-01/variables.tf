@@ -55,16 +55,21 @@ variable "lxc_password" {
 variable "lxc_containers" {
   description = "Map of LXC containers to create"
   type = map(object({
-    vmid                 = number
-    cores                = optional(number, 1)
-    memory               = optional(number, 4096)
-    ip                   = string
-    os_disk_size         = optional(string, "32G")
-    data_disk_size       = optional(string, null)
-        data_disk_mountpoint = optional(string, "/mnt/data")
-        onboot               = optional(bool, true)
-      }))
-    }
+      vmid                 = number
+      cores                = optional(number, 1)
+      memory               = optional(number, 4096)
+      ip                   = string
+      os_disk_size         = optional(string, "32G")
+      data_disk_size       = optional(string, null)
+          data_disk_mountpoint = optional(string, "/mnt/data")
+          onboot               = optional(bool, true)
+          # OSTemplate/OSType: Default Ubuntu 24.04. Auf schlankere Systeme
+          # (z.B. Debian minimal) per-Container umstellbar, ohne alle LXCs
+          # zu recreaten.
+          ostemplate           = optional(string, "local:vztmpl/ubuntu-24.04-standard_24.04-2_amd64.tar.zst")
+          ostype               = optional(string, "ubuntu")
+        }))
+      }
 
 variable "k3s_vms" {
   description = "Map of K3s VMs to create"

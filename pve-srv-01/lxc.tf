@@ -2,12 +2,12 @@ resource "proxmox_lxc" "lxc_container" {
   for_each = var.lxc_containers
 
   target_node  = "pve-srv-01"
-  hostname     = each.key
-  vmid         = each.value.vmid
-  ostemplate   = "local:vztmpl/ubuntu-24.04-standard_24.04-2_amd64.tar.zst"
-  password     = var.lxc_password
-  ssh_public_keys = var.ci_ssh_public_key
-  ostype       = "ubuntu"
+    hostname     = each.key
+    vmid         = each.value.vmid
+    ostemplate   = each.value.ostemplate
+    password     = var.lxc_password
+    ssh_public_keys = var.ci_ssh_public_key
+    ostype       = each.value.ostype
   unprivileged = true
   cores        = each.value.cores
   memory       = each.value.memory
