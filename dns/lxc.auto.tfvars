@@ -44,9 +44,4 @@ lxc_records = {
     name      = "lxc-pelican"
     addresses = ["192.168.178.40"]
   }
-  # WEGWERF-DEMO: Ansilume (Ansible-UI-Alternative)
-  "lxc-ansilume" = {
-    name      = "lxc-ansilume"
-    addresses = ["192.168.178.55"]
-  }
 }

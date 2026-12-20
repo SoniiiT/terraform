@@ -45,14 +45,4 @@ lxc_containers = {
     ostemplate           = "local:vztmpl/debian-12-standard_12.12-1_amd64.tar.zst"
     ostype               = "debian"
   }
-  # Ansilume - WEGWERF-DEMO (Ansible-UI-Alternative, Docker). Nur zum Durchklicken,
-  # kein onboot. Loeschen nach Entscheidung.
-  "lxc-ansilume" = {
-    vmid         = 110
-    cores        = 2
-    memory       = 4096
-    ip           = "192.168.178.55"
-    os_disk_size = "20G"
-    onboot       = false
-  }
 }
