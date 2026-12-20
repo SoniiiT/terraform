@@ -1,9 +1,5 @@
 # Generated LXC DNS records
 lxc_records = {
-  "lxc-bind9" = {
-    name      = "lxc-bind9"
-    addresses = ["192.168.178.3"]
-  }
   "lxc-harbor" = {
     name      = "lxc-harbor"
     addresses = ["192.168.178.42"]

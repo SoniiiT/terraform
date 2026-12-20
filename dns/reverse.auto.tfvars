@@ -4,10 +4,6 @@
 # ptr is the FQDN
 
 ptr_records = {
-  "lxc-bind9" = {
-    name = "3"
-    ptr  = "lxc-bind9.home.soniiit.net."
-  }
   "pve-srv-01" = {
     name = "6"
     ptr  = "pve-srv-01.home.soniiit.net."
@@ -65,7 +61,7 @@ ptr_records = {
     ptr  = "jellyfin-home-01.home.soniiit.net."
   }
   "lxc-pelican" = {
-    name = "41"
+    name = "40"
     ptr  = "lxc-pelican.home.soniiit.net."
   }
 }
