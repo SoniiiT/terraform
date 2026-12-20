@@ -64,4 +64,8 @@ ptr_records = {
     name = "98"
     ptr  = "jellyfin-home-01.home.soniiit.net."
   }
+  "lxc-pelican" = {
+    name = "41"
+    ptr  = "lxc-pelican.home.soniiit.net."
+  }
 }
