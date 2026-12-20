@@ -55,14 +55,4 @@ lxc_containers = {
     os_disk_size = "20G"
     onboot       = false
   }
-  # SculptOps - WEGWERF-DEMO (Ansible-UI-Alternative, Docker). Nur zum Durchklicken,
-  # kein onboot. Loeschen nach Entscheidung.
-  "lxc-sculptops" = {
-    vmid         = 111
-    cores        = 2
-    memory       = 4096
-    ip           = "192.168.178.56"
-    os_disk_size = "20G"
-    onboot       = false
-  }
 }

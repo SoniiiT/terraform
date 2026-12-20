@@ -49,9 +49,4 @@ lxc_records = {
     name      = "lxc-ansilume"
     addresses = ["192.168.178.55"]
   }
-  # WEGWERF-DEMO: SculptOps (Ansible-UI-Alternative)
-  "lxc-sculptops" = {
-    name      = "lxc-sculptops"
-    addresses = ["192.168.178.56"]
-  }
 }
