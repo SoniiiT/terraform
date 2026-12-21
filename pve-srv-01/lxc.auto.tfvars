@@ -37,4 +37,15 @@ lxc_containers = {
     ostemplate           = "local:vztmpl/debian-12-standard_12.12-1_amd64.tar.zst"
     ostype               = "debian"
   }
+
+  # Paperless-ngx: Dokumentenarchiv (Gehaltsabrechnungen, Personio-Dokumente, OCR).
+  # Ubuntu 24.04 Docker-Guest (Repo-Default). 2 Cores, 4GB RAM fuer OCR.
+  "lxc-paperless" = {
+    vmid         = 210
+    cores        = 2
+    memory       = 4096
+    ip           = "192.168.178.54"
+    os_disk_size = "50G"
+  }
+
 }

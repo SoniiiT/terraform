@@ -40,4 +40,10 @@ lxc_records = {
     name      = "lxc-pelican"
     addresses = ["192.168.178.40"]
   }
+
+  "lxc-paperless" = {
+    name      = "lxc-paperless"
+    addresses = ["192.168.178.54"]
+  }
+
 }
