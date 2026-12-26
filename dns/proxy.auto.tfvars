@@ -181,4 +181,13 @@ proxy_records = {
     name      = "ffxiv-gil-tracker"
     addresses = ["192.168.178.32"]
   }
+
+  "affine" = {
+    name      = "affine"
+    addresses = ["192.168.178.30"]
+  }
+  "docmost" = {
+    name      = "docmost"
+    addresses = ["192.168.178.30"]
+  }
 }
