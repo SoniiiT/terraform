@@ -182,10 +182,6 @@ proxy_records = {
     addresses = ["192.168.178.32"]
   }
 
-  "affine" = {
-    name      = "affine"
-    addresses = ["192.168.178.9"]
-  }
   "outline" = {
     name      = "outline"
     addresses = ["192.168.178.9"]
