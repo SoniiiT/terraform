@@ -34,10 +34,6 @@ proxy_records = {
     name      = "romm"
     addresses = ["192.168.178.30"]
   }
-  "immich" = {
-    name      = "immich"
-    addresses = ["192.168.178.30"]
-  }
   "ente" = {
     name      = "ente"
     addresses = ["192.168.178.30"]
