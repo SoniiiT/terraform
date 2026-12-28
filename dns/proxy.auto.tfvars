@@ -190,4 +190,8 @@ proxy_records = {
     name      = "docmost"
     addresses = ["192.168.178.30"]
   }
+  "outline" = {
+    name      = "outline"
+    addresses = ["192.168.178.30"]
+  }
 }
