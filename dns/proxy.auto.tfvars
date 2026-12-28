@@ -186,4 +186,8 @@ proxy_records = {
     name      = "outline"
     addresses = ["192.168.178.9"]
   }
+  "openconcho" = {
+    name      = "openconcho"
+    addresses = ["192.168.178.9"]
+  }
 }
