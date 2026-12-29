@@ -46,4 +46,8 @@ lxc_records = {
     addresses = ["192.168.178.54"]
   }
 
+  "lxc-home-services" = {
+    name      = "lxc-home-services"
+    addresses = ["192.168.178.55"]
+  }
 }
