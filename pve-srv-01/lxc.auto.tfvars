@@ -9,19 +9,6 @@ lxc_containers = {
     ip           = "192.168.178.3"
     os_disk_size = "32G"
   }
-  "lxc-remotely" = {
-    vmid   = 103
-    cores  = 1
-    memory = 8192
-    ip     = "192.168.178.46"
-  }
-  "lxc-homelable" = {
-    vmid         = 207
-    cores        = 2
-    memory       = 2048
-    ip           = "192.168.178.52"
-    os_disk_size = "20G"
-  }
   # Pelican Game Panel - Test-/Produktionsinstanz (AMP-Alternative).
   # Specs angelehnt an lxc-amp (6 Cores, 32GB). Rootfs 32G auf M2-Storage,
   # Game-Server-Daten 480G auf HDD-Storage (mountpoint /var/lib/pelican).
