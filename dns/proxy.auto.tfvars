@@ -132,6 +132,10 @@ proxy_records = {
     name      = "glance"
     addresses = ["192.168.178.30"]
   }
+  "uptimekuma" = {
+    name      = "uptimekuma"
+    addresses = ["192.168.178.30"]
+  }
   "pve-helper" = {
     name      = "pve-helper"
     addresses = ["192.168.178.30"]
