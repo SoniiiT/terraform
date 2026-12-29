@@ -32,10 +32,6 @@ ptr_records = {
     name = "45"
     ptr  = "lxc-wireguard.home.soniiit.net."
   }
-  "lxc-remotely" = {
-    name = "46"
-    ptr  = "lxc-remotely.home.soniiit.net."
-  }
   "lxc-semaphore" = {
     name = "50"
     ptr  = "lxc-semaphore.home.soniiit.net."
@@ -43,10 +39,6 @@ ptr_records = {
   "lxc-omada" = {
     name = "51"
     ptr  = "lxc-omada.home.soniiit.net."
-  }
-  "lxc-homelable" = {
-    name = "52"
-    ptr  = "lxc-homelable.home.soniiit.net."
   }
   "github-runner-terraform" = {
     name = "70"

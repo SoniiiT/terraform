@@ -12,10 +12,6 @@ lxc_records = {
     name      = "lxc-wireguard"
     addresses = ["192.168.178.45"]
   }
-  "lxc-remotely" = {
-    name      = "lxc-remotely"
-    addresses = ["192.168.178.46"]
-  }
   "lxc-semaphore" = {
     name      = "lxc-semaphore"
     addresses = ["192.168.178.50"]
@@ -23,10 +19,6 @@ lxc_records = {
   "lxc-omada" = {
     name      = "lxc-omada"
     addresses = ["192.168.178.51"]
-  }
-  "lxc-homelable" = {
-    name      = "lxc-homelable"
-    addresses = ["192.168.178.52"]
   }
   "lxc-pve-helper-scripts" = {
     name      = "lxc-pve-helper-scripts"
