@@ -88,6 +88,10 @@ proxy_records = {
     name      = "homelable"
     addresses = ["192.168.178.30"]
   }
+  "home-services" = {
+    name      = "home-services"
+    addresses = ["192.168.178.30"]
+  }
   "semaphore" = {
     name      = "semaphore"
     addresses = ["192.168.178.30"]

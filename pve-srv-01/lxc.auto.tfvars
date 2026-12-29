@@ -48,4 +48,11 @@ lxc_containers = {
     os_disk_size = "50G"
   }
 
+  "lxc-home-services" = {
+    vmid         = 208
+    cores        = 2
+    memory       = 2048
+    ip           = "192.168.178.55"
+    os_disk_size = "20G"
+  }
 }
