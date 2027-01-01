@@ -60,4 +60,8 @@ ptr_records = {
     name = "55"
     ptr  = "lxc-home-services.home.soniiit.net."
   }
+  "gns3-srv-01" = {
+    name = "60"
+    ptr  = "gns3-srv-01.home.soniiit.net."
+  }
 }

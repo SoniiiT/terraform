@@ -12,4 +12,8 @@ app_records = {
     name      = "app-srv-03"
     addresses = ["192.168.178.93"]
   }
+  "gns3-srv-01" = {
+    name      = "gns3-srv-01"
+    addresses = ["192.168.178.60"]
+  }
 }
