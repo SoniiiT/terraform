@@ -5,6 +5,7 @@ app_vms = {
     description = "GNS3 Netzwerk-Labor (Lernen)"
     tags        = "ubuntu;gns3"
     cores       = 4
+    cpu_type    = "host"
     memory      = 32768
     ip          = "192.168.178.60"
     disk_size   = "64G"
