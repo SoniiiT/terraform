@@ -8,6 +8,6 @@ app_vms = {
     cpu_type    = "host"
     memory      = 32768
     ip          = "192.168.178.60"
-    disk_size   = "64G"
+    disk_size   = "128G"
   }
 }
